@@ -1,0 +1,165 @@
+/* ---------- GLOBAL APP STYLE ---------- */
+.root, .border-pane {
+    -fx-background-color: linear-gradient(to bottom right, #fbead2, #f9d6b3);
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+/* ---------- TOP BAR ---------- */
+#searchFieldBox {
+    -fx-background-color: linear-gradient(to right, #f4b183, #f9d6b3);
+    -fx-padding: 10;
+    -fx-spacing: 10;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 5, 0, 0, 2);
+}
+
+#imgLogo {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 0, 2);
+}
+
+/* ---------- SEARCH FIELD ---------- */
+#searchField {
+    -fx-pref-width: 400;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #e29b5f;
+    -fx-border-width: 1;
+    -fx-background-color: #fff8f2;
+    -fx-prompt-text-fill: #b3825f;
+    -fx-text-fill: #5a3d2c;
+}
+
+/* ---------- SEARCH BUTTON ---------- */
+#searchButton {
+    -fx-background-color: #e29b5f;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+}
+#searchButton:hover {
+    -fx-background-color: #d88d4c;
+}
+
+/* ---------- LEFT NAVIGATION ---------- */
+#leftBox {
+    -fx-background-color: linear-gradient(to bottom, #f7c389, #f0a76d);
+    -fx-padding: 20;
+    -fx-spacing: 15;
+    -fx-border-radius: 0 10 10 0;
+}
+
+#leftBox Button {
+    -fx-background-color: #fff2e0;
+    -fx-text-fill: #5a3d2c;
+    -fx-background-radius: 10;
+    -fx-pref-width: 120;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 5, 0, 0, 2);
+}
+#leftBox Button:hover {
+    -fx-background-color: #ffe3c4;
+}
+
+/* ---------- CENTER CONTENT ---------- */
+#centerBox {
+    -fx-background-color: #fff8f2;
+    -fx-padding: 30;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 5, 0, 0, 3);
+}
+
+/* ---------- LIST VIEW ---------- */
+#searchSuggestion {
+    -fx-background-color: #fff8f2;
+    -fx-border-color: #e29b5f;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 5;
+}
+#searchSuggestion .list-cell {
+    -fx-text-fill: #5a3d2c;
+    -fx-background-color: transparent;
+}
+#searchSuggestion .list-cell:hover {
+    -fx-background-color: #ffe3c4;
+}
+/* Top Bar */
+#searchFieldBox {
+    -fx-background-color: linear-gradient(to right, #f4b183, #f9d6b3);
+    -fx-padding: 8;
+    -fx-background-radius: 10;
+}
+
+/* Buttons */
+#leftBox Button {
+    -fx-background-color: #fff2e0;
+    -fx-background-radius: 10;
+    -fx-text-fill: #5a3d2c;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+}
+#leftBox Button:hover {
+    -fx-background-color: #ffe3c4;
+}
+
+/* Center content */
+#centerBox {
+    -fx-background-color: #fff8f2;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 5, 0, 0, 3);
+}
+
+/* Center Box Titles */
+.text {
+    -fx-font-family: "Arial";
+    -fx-fill: #333;
+}
+
+
+.membersbox-style {
+    -fx-spacing: 20;
+    -fx-alignment: center;
+    -fx-padding: 20;
+    -fx-background-color: linear-gradient(to right, #f5f7fa, #c3cfe2);
+    -fx-border-color: #bdc3c7;
+    -fx-border-width: 2;
+    -fx-border-radius: 15;
+    -fx-background-radius: 15;
+}
+
+
+.mem-style {
+    -fx-alignment: center;
+    -fx-spacing: 10;
+    -fx-padding: 10;
+}
+
+.mem-style > Text {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-fill: #34495e;
+}
+
+
+.img-style {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 10, 0.5, 0, 0);
+    -fx-cursor: hand;
+    -fx-background-radius: 15;
+    -fx-border-radius: 15;
+    -fx-border-color: #ecf0f1;
+    -fx-border-width: 2;
+    -fx-opacity: 0.95;
+    -fx-transition: all 0.3s ease;
+}
+
+
+.img-style:hover {
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+    -fx-opacity: 1;
+}
+
